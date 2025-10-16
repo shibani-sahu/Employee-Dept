@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmptoDept</title>
+</head>
+<body>
+    <center>
+        <h1>EMPLOYEE DEPARTMENT Joins Table</h1>
+        <table border="3px" >
+            <tr>
+                <th>Ename</th>
+                <th>Empno</th>
+                <th>Job</th>
+                <th>Sal</th>
+                <th>E.Dept_no</th>
+                <th>Comm</th>
+                <th>Dname</th>
+                <th>Loc</th>
+                <th>D.Dept_no</th>
+            </tr>
+            {% for ED in QLEDO%}
+            <tr>
+            <td>{{ED.ename}}</td>
+            <td>{{ED.emp_no}}</td>
+            <td>{{ED.job}}</td>
+            <td>{{ED.sal}}</td>
+            <td>{{ED.dept_no}}</td>
+            <td>{{ED.comm}}</td>
+            <td>{{ED.dept_no.dname}}</td>
+            <td>{{ED.dept_no.loc}}</td>
+            <td>{{ED.dept_no.dept_no}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </center>
+</body>
+</html>
